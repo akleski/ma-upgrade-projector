@@ -31,6 +31,18 @@ Pilot plans list A-Coins, Pilot Marks, and XP. XP is shown separately because th
 
 Use `--export` with a new `.md` or `.html` file. Open the HTML and use your browser's Print or Save as PDF. Existing files are not overwritten.
 
+## My Player Stats in VS Code Chat
+
+Open this repository in VS Code. In Copilot Chat, attach a screenshot of your Mech Arena profile card and run `/mech-arena-stats`. You can also ask Chat to analyze your Mech Arena stats and let it pick up the [skill](.agents/skills/mech-arena-stats/SKILL.md).
+
+Chat shows the extracted counts and saves dated snapshots for one player in `.mech-arena-stats/profile-history.json`, a Git-ignored file in this workspace. It stores stats and the screenshot upload date, not the image. Reply with corrections to update a saved snapshot, or ask for progress without attaching another screenshot. Delete the JSON file to reset history.
+
+Once two comparable snapshots record additional battles, Chat reports the changes and projects cumulative stats after 100 more battles at the latest measured win and kill rates. This is an estimate, not a date prediction. No extension, leaderboard, or stats website is needed.
+
+For offline use, select a locally hosted vision model **before** attaching the screenshot. The skill uses the current chat model; a cloud model such as `azure/OAI-Azure/gpt-6.2-sol` is not offline, even when selected in VS Code.
+
+The replacement composite score is **win rate in percentage points + 100 × kills per battle** (e.g. 60% and 2.5 kills per battle score 310). It appears only from **2,000 battles** onward.
+
 ## Catalogs
 
 | Catalog | Regenerate |

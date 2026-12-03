@@ -3,3 +3,4 @@
 /examples/*/snapshot.png
 node_modules/
 .github/
+/.mech-arena-stats/
