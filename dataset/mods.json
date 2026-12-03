@@ -1,0 +1,412 @@
+{
+  "items": [
+    {
+      "mod_label": "Perimeter ML",
+      "mod_name": "perimeter_ml",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 380,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Blockade ML",
+      "mod_name": "blockade_ml",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 615,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Perimeter ",
+      "mod_name": "perimeter",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 2945,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Blockade ",
+      "mod_name": "blockade",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 3825,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Hardened hull ",
+      "mod_name": "hardened_hull",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 1480,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Canopy ",
+      "mod_name": "canopy",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 1480,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Galvanic Hull ",
+      "mod_name": "galvanic_hull",
+      "purchase_currency": "basic_mod_parts",
+      "purchase_cost": 2360,
+      "rarity": "epic"
+    },
+    {
+      "mod_label": "Perimeter ML",
+      "mod_name": "perimeter_ml",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 115,
+      "rarity": "legendary"
+    },
+    {
+      "mod_label": "Blockade ML",
+      "mod_name": "blockade_ml",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 300,
+      "rarity": "legendary"
+    },
+    {
+      "mod_label": "Perimeter ",
+      "mod_name": "perimeter",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 1175,
+      "rarity": "legendary"
+    },
+    {
+      "mod_label": "Blockade ",
+      "mod_name": "blockade",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 1575,
+      "rarity": "legendary"
+    },
+    {
+      "mod_label": "Hardened hull ",
+      "mod_name": "hardened_hull",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 600,
+      "rarity": "legendary"
+    },
+    {
+      "mod_label": "Canopy ",
+      "mod_name": "canopy",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 660,
+      "rarity": "legendary"
+    },
+    {
+      "mod_label": "Galvanic Hull ",
+      "mod_name": "galvanic_hull",
+      "purchase_currency": "elite_mod_parts",
+      "purchase_cost": 1030,
+      "rarity": "legendary"
+    }
+  ],
+  "schedules": {
+    "epic_perimeter_ml": [
+      {
+        "basic_mod_parts": 130,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 280,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 65
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 80
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 330
+      }
+    ],
+    "epic_blockade_ml": [
+      {
+        "basic_mod_parts": 360,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 715,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 40
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 170
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 330
+      }
+    ],
+    "epic_perimeter": [
+      {
+        "basic_mod_parts": 300,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 890,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 75
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 150
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 255
+      }
+    ],
+    "epic_blockade": [
+      {
+        "basic_mod_parts": 590,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 1180,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 110
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 185
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 365
+      }
+    ],
+    "epic_hardened_hull": [
+      {
+        "basic_mod_parts": 300,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 595,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 40
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 110
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 110
+      }
+    ],
+    "epic_canopy": [
+      {
+        "basic_mod_parts": 300,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 300,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 45
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 70
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 185
+      }
+    ],
+    "epic_galvanic_hull": [
+      {
+        "basic_mod_parts": 590,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 595,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 75
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 110
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 255
+      }
+    ],
+    "legendary_perimeter_ml": [
+      {
+        "basic_mod_parts": 455,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 1080,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 155
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 310
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 815
+      }
+    ],
+    "legendary_blockade_ml": [
+      {
+        "basic_mod_parts": 1195,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 2405,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 190
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 420
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 995
+      }
+    ],
+    "legendary_perimeter": [
+      {
+        "basic_mod_parts": 1765,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 2355,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 260
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 440
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 955
+      }
+    ],
+    "legendary_blockade": [
+      {
+        "basic_mod_parts": 2350,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 3230,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 370
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 660
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 1245
+      }
+    ],
+    "legendary_hardened_hull": [
+      {
+        "basic_mod_parts": 970,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 1445,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 240
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 305
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 360
+      }
+    ],
+    "legendary_canopy": [
+      {
+        "basic_mod_parts": 885,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 1180,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 110
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 220
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 585
+      }
+    ],
+    "legendary_galvanic_hull": [
+      {
+        "basic_mod_parts": 1470,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 2360,
+        "elite_mod_parts": 0
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 220
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 405
+      },
+      {
+        "basic_mod_parts": 0,
+        "elite_mod_parts": 845
+      }
+    ]
+  }
+}

@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "calculate": "node calculate.cjs"
+    "calculate": "node calculate.cjs",
+    "plan": "node plan-upgrade.cjs",
+    "test": "node --test"
   },
   "dependencies": {
     "playwright-core": "1.65.2"

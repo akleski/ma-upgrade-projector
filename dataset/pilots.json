@@ -1,0 +1,987 @@
+{
+  "items": [
+    {
+      "name": "Acantha",
+      "skill": "Assault",
+      "cost": {
+        "amount": 0,
+        "currency": "Paid"
+      },
+      "image_url": "/pilot_images/Acantha.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Archangel",
+      "skill": "Sniper",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Archangel.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Asami",
+      "skill": "Beam",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Asami.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Asmodeus",
+      "skill": "Heavy duty",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Asmodeus.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Baron",
+      "skill": "Sniper",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Baron.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Boar",
+      "skill": "Artillery",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Boar.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Case",
+      "skill": "Heavy duty",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Case.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Chimera",
+      "skill": "Heavy duty",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Chimera.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Crow",
+      "skill": "Guided",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Crow.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Diesel",
+      "skill": "Missile",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Diesel.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Fei",
+      "skill": "Artillery",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Fei.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Galvan",
+      "skill": "Close quarters",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Galvan.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "G Lock",
+      "skill": "Close quarters",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/G Lock.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Impulse",
+      "skill": "Barrage",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Impulse.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Ingrid",
+      "skill": "Beam",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Ingrid.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Jester",
+      "skill": "Close quarters",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Jester.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Lodestar",
+      "skill": "Barrage",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Lodestar.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Major",
+      "skill": "Assault",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Major.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Mako",
+      "skill": "Beam",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Mako.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Maverick",
+      "skill": "Sniper",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Maverick.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Morpho",
+      "skill": "Sniper",
+      "cost": {
+        "amount": "$",
+        "currency": "Paid"
+      },
+      "image_url": "/pilot_images/Morpho.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Myna",
+      "skill": "Close quarters",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Myna.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Neev",
+      "skill": "Close quarters",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Neev.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Nicklas",
+      "skill": "Missile",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Nicklas.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Nova",
+      "skill": "Missile",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Nova.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Red",
+      "skill": "Assault",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Red.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Rosa",
+      "skill": "Guided",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Rosa.png",
+      "rarity": "epic"
+    },
+    {
+      "name": "Samson",
+      "skill": "Missile",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Samson.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Spark",
+      "skill": "Artillery",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Spark.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Stefania",
+      "skill": "Guided",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Stefania.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Sunny",
+      "skill": "Assault",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Sunny.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Targe",
+      "skill": "Artillery",
+      "cost": {
+        "amount": "$",
+        "currency": "Paid"
+      },
+      "image_url": "/pilot_images/Targe.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Torchlight",
+      "skill": "Sniper",
+      "cost": {
+        "amount": 40000,
+        "currency": "Credits"
+      },
+      "image_url": "/pilot_images/Torchlight.png",
+      "rarity": "rare"
+    },
+    {
+      "name": "Val",
+      "skill": "Barrage",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Val.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Vox",
+      "skill": "Guided",
+      "cost": {
+        "amount": 3840,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Vox.png",
+      "rarity": "legendary"
+    },
+    {
+      "name": "Yeti",
+      "skill": "Beam",
+      "cost": {
+        "amount": 1040,
+        "currency": "A coins"
+      },
+      "image_url": "/pilot_images/Yeti.png",
+      "rarity": "epic"
+    }
+  ],
+  "schedules": {
+    "epic": [
+      {
+        "acoins": 8,
+        "marks": 0,
+        "xp": 800
+      },
+      {
+        "acoins": 10,
+        "marks": 0,
+        "xp": 905
+      },
+      {
+        "acoins": 12,
+        "marks": 0,
+        "xp": 1035
+      },
+      {
+        "acoins": 14,
+        "marks": 0,
+        "xp": 1175
+      },
+      {
+        "acoins": 15,
+        "marks": 0,
+        "xp": 1335
+      },
+      {
+        "acoins": 18,
+        "marks": 0,
+        "xp": 1520
+      },
+      {
+        "acoins": 0,
+        "marks": 70,
+        "xp": 0
+      },
+      {
+        "acoins": 21,
+        "marks": 0,
+        "xp": 1965
+      },
+      {
+        "acoins": 25,
+        "marks": 0,
+        "xp": 2235
+      },
+      {
+        "acoins": 28,
+        "marks": 0,
+        "xp": 2545
+      },
+      {
+        "acoins": 32,
+        "marks": 0,
+        "xp": 2895
+      },
+      {
+        "acoins": 35,
+        "marks": 0,
+        "xp": 3290
+      },
+      {
+        "acoins": 42,
+        "marks": 0,
+        "xp": 3745
+      },
+      {
+        "acoins": 0,
+        "marks": 175,
+        "xp": 0
+      },
+      {
+        "acoins": 53,
+        "marks": 0,
+        "xp": 4580
+      },
+      {
+        "acoins": 60,
+        "marks": 0,
+        "xp": 5515
+      },
+      {
+        "acoins": 70,
+        "marks": 0,
+        "xp": 6270
+      },
+      {
+        "acoins": 77,
+        "marks": 0,
+        "xp": 7135
+      },
+      {
+        "acoins": 88,
+        "marks": 0,
+        "xp": 8120
+      },
+      {
+        "acoins": 105,
+        "marks": 0,
+        "xp": 9240
+      },
+      {
+        "acoins": 0,
+        "marks": 350,
+        "xp": 0
+      },
+      {
+        "acoins": 28,
+        "marks": 0,
+        "xp": 11955
+      },
+      {
+        "acoins": 32,
+        "marks": 0,
+        "xp": 13605
+      },
+      {
+        "acoins": 35,
+        "marks": 0,
+        "xp": 15475
+      },
+      {
+        "acoins": 39,
+        "marks": 0,
+        "xp": 17610
+      },
+      {
+        "acoins": 42,
+        "marks": 0,
+        "xp": 20035
+      },
+      {
+        "acoins": 49,
+        "marks": 0,
+        "xp": 22790
+      },
+      {
+        "acoins": 0,
+        "marks": 2100,
+        "xp": 0
+      },
+      {
+        "acoins": 45,
+        "marks": 0,
+        "xp": 29500
+      },
+      {
+        "acoins": 53,
+        "marks": 0,
+        "xp": 33560
+      },
+      {
+        "acoins": 60,
+        "marks": 0,
+        "xp": 38180
+      },
+      {
+        "acoins": 68,
+        "marks": 0,
+        "xp": 43440
+      },
+      {
+        "acoins": 78,
+        "marks": 0,
+        "xp": 49420
+      },
+      {
+        "acoins": 88,
+        "marks": 0,
+        "xp": 56225
+      },
+      {
+        "acoins": 0,
+        "marks": 7000,
+        "xp": 0
+      },
+      {
+        "acoins": 158,
+        "marks": 0,
+        "xp": 72770
+      },
+      {
+        "acoins": 179,
+        "marks": 0,
+        "xp": 82795
+      },
+      {
+        "acoins": 203,
+        "marks": 0,
+        "xp": 94195
+      },
+      {
+        "acoins": 231,
+        "marks": 0,
+        "xp": 107165
+      },
+      {
+        "acoins": 266,
+        "marks": 0,
+        "xp": 121920
+      },
+      {
+        "acoins": 305,
+        "marks": 0,
+        "xp": 140000
+      }
+    ],
+    "legendary": [
+      {
+        "acoins": 12,
+        "marks": 0,
+        "xp": 1140
+      },
+      {
+        "acoins": 14,
+        "marks": 0,
+        "xp": 1295
+      },
+      {
+        "acoins": 17,
+        "marks": 0,
+        "xp": 1475
+      },
+      {
+        "acoins": 20,
+        "marks": 0,
+        "xp": 1675
+      },
+      {
+        "acoins": 22,
+        "marks": 0,
+        "xp": 1905
+      },
+      {
+        "acoins": 25,
+        "marks": 0,
+        "xp": 2170
+      },
+      {
+        "acoins": 0,
+        "marks": 100,
+        "xp": 0
+      },
+      {
+        "acoins": 30,
+        "marks": 0,
+        "xp": 2805
+      },
+      {
+        "acoins": 35,
+        "marks": 0,
+        "xp": 3195
+      },
+      {
+        "acoins": 40,
+        "marks": 0,
+        "xp": 3635
+      },
+      {
+        "acoins": 45,
+        "marks": 0,
+        "xp": 4135
+      },
+      {
+        "acoins": 50,
+        "marks": 0,
+        "xp": 4695
+      },
+      {
+        "acoins": 60,
+        "marks": 0,
+        "xp": 5350
+      },
+      {
+        "acoins": 0,
+        "marks": 250,
+        "xp": 0
+      },
+      {
+        "acoins": 75,
+        "marks": 0,
+        "xp": 6925
+      },
+      {
+        "acoins": 85,
+        "marks": 0,
+        "xp": 7880
+      },
+      {
+        "acoins": 100,
+        "marks": 0,
+        "xp": 8955
+      },
+      {
+        "acoins": 110,
+        "marks": 0,
+        "xp": 10195
+      },
+      {
+        "acoins": 125,
+        "marks": 0,
+        "xp": 11600
+      },
+      {
+        "acoins": 150,
+        "marks": 0,
+        "xp": 13200
+      },
+      {
+        "acoins": 0,
+        "marks": 500,
+        "xp": 0
+      },
+      {
+        "acoins": 40,
+        "marks": 0,
+        "xp": 17080
+      },
+      {
+        "acoins": 45,
+        "marks": 0,
+        "xp": 19440
+      },
+      {
+        "acoins": 50,
+        "marks": 0,
+        "xp": 22110
+      },
+      {
+        "acoins": 55,
+        "marks": 0,
+        "xp": 25160
+      },
+      {
+        "acoins": 60,
+        "marks": 0,
+        "xp": 28620
+      },
+      {
+        "acoins": 70,
+        "marks": 0,
+        "xp": 32560
+      },
+      {
+        "acoins": 0,
+        "marks": 3000,
+        "xp": 0
+      },
+      {
+        "acoins": 90,
+        "marks": 0,
+        "xp": 42140
+      },
+      {
+        "acoins": 105,
+        "marks": 0,
+        "xp": 47945
+      },
+      {
+        "acoins": 120,
+        "marks": 0,
+        "xp": 54550
+      },
+      {
+        "acoins": 135,
+        "marks": 0,
+        "xp": 62060
+      },
+      {
+        "acoins": 155,
+        "marks": 0,
+        "xp": 70600
+      },
+      {
+        "acoins": 175,
+        "marks": 0,
+        "xp": 80320
+      },
+      {
+        "acoins": 0,
+        "marks": 10000,
+        "xp": 0
+      },
+      {
+        "acoins": 225,
+        "marks": 0,
+        "xp": 103960
+      },
+      {
+        "acoins": 255,
+        "marks": 0,
+        "xp": 118280
+      },
+      {
+        "acoins": 290,
+        "marks": 0,
+        "xp": 134565
+      },
+      {
+        "acoins": 330,
+        "marks": 0,
+        "xp": 153090
+      },
+      {
+        "acoins": 380,
+        "marks": 0,
+        "xp": 174170
+      },
+      {
+        "acoins": 435,
+        "marks": 0,
+        "xp": 200000
+      }
+    ],
+    "rare": [
+      {
+        "acoins": 6,
+        "marks": 0,
+        "xp": 570
+      },
+      {
+        "acoins": 7,
+        "marks": 0,
+        "xp": 650
+      },
+      {
+        "acoins": 9,
+        "marks": 0,
+        "xp": 740
+      },
+      {
+        "acoins": 10,
+        "marks": 0,
+        "xp": 840
+      },
+      {
+        "acoins": 11,
+        "marks": 0,
+        "xp": 955
+      },
+      {
+        "acoins": 13,
+        "marks": 0,
+        "xp": 1055
+      },
+      {
+        "acoins": 0,
+        "marks": 50,
+        "xp": 0
+      },
+      {
+        "acoins": 15,
+        "marks": 0,
+        "xp": 1405
+      },
+      {
+        "acoins": 18,
+        "marks": 0,
+        "xp": 1600
+      },
+      {
+        "acoins": 20,
+        "marks": 0,
+        "xp": 1820
+      },
+      {
+        "acoins": 23,
+        "marks": 0,
+        "xp": 2070
+      },
+      {
+        "acoins": 25,
+        "marks": 0,
+        "xp": 2350
+      },
+      {
+        "acoins": 30,
+        "marks": 0,
+        "xp": 2675
+      },
+      {
+        "acoins": 0,
+        "marks": 125,
+        "xp": 0
+      },
+      {
+        "acoins": 38,
+        "marks": 0,
+        "xp": 3465
+      },
+      {
+        "acoins": 43,
+        "marks": 0,
+        "xp": 3940
+      },
+      {
+        "acoins": 50,
+        "marks": 0,
+        "xp": 4480
+      },
+      {
+        "acoins": 55,
+        "marks": 0,
+        "xp": 5100
+      },
+      {
+        "acoins": 63,
+        "marks": 0,
+        "xp": 5800
+      },
+      {
+        "acoins": 75,
+        "marks": 0,
+        "xp": 6600
+      },
+      {
+        "acoins": 0,
+        "marks": 250,
+        "xp": 0
+      },
+      {
+        "acoins": 20,
+        "marks": 0,
+        "xp": 8540
+      },
+      {
+        "acoins": 23,
+        "marks": 0,
+        "xp": 9720
+      },
+      {
+        "acoins": 25,
+        "marks": 0,
+        "xp": 11055
+      },
+      {
+        "acoins": 28,
+        "marks": 0,
+        "xp": 12580
+      },
+      {
+        "acoins": 30,
+        "marks": 0,
+        "xp": 14310
+      },
+      {
+        "acoins": 35,
+        "marks": 0,
+        "xp": 16280
+      },
+      {
+        "acoins": 0,
+        "marks": 1500,
+        "xp": 0
+      },
+      {
+        "acoins": 45,
+        "marks": 0,
+        "xp": 21070
+      },
+      {
+        "acoins": 53,
+        "marks": 0,
+        "xp": 23975
+      },
+      {
+        "acoins": 60,
+        "marks": 0,
+        "xp": 27275
+      },
+      {
+        "acoins": 68,
+        "marks": 0,
+        "xp": 31030
+      },
+      {
+        "acoins": 78,
+        "marks": 0,
+        "xp": 35300
+      },
+      {
+        "acoins": 88,
+        "marks": 0,
+        "xp": 40160
+      },
+      {
+        "acoins": 0,
+        "marks": 5000,
+        "xp": 0
+      },
+      {
+        "acoins": 113,
+        "marks": 0,
+        "xp": 51980
+      },
+      {
+        "acoins": 128,
+        "marks": 0,
+        "xp": 59140
+      },
+      {
+        "acoins": 145,
+        "marks": 0,
+        "xp": 67285
+      },
+      {
+        "acoins": 165,
+        "marks": 0,
+        "xp": 76545
+      },
+      {
+        "acoins": 190,
+        "marks": 0,
+        "xp": 87085
+      },
+      {
+        "acoins": 218,
+        "marks": 0,
+        "xp": 100000
+      }
+    ]
+  }
+}

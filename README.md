@@ -18,14 +18,36 @@ Arguments are the site's exact item name, current star rank, current level, avai
 
 Chrome is tried first, then Edge. To use a specific Chromium executable, set `CHROMIUM_EXECUTABLE` to its full path before running the script.
 
-## Master catalog
+## Pilot and mod planners
 
-[dataset/master_list.json](dataset/master_list.json) is the only generated catalog. Regenerate it with:
+These standalone commands use local catalogs and need neither a browser nor network access. By default, they print a Markdown plan up to the maximum level. Pass available resources to see what you still need; omitted balances count as zero.
 
 ```powershell
-node .\build-master-list.cjs
+node .\plan-upgrade.cjs pilot Archangel 1 7 --to-stars 2 --to-level 1 --marks 40
+node .\plan-upgrade.cjs mod "Perimeter ML" 2 --to-level 5 --rarity epic --mech-rarity rare --basic-parts 100 --elite-parts 25 --export .\mod-plan.html
 ```
 
-The master catalog preserves every field in [dataset/list.json](dataset/list.json). `weapon_type` uses the [community wiki's family classifications](https://mecharena.wiki.gg/wiki/Weapons); `null` means either a mech or an unverified weapon family. `upgrade_to_max` includes the first paid starting rank, the target (6★ L7), base resource totals, and per-step costs and running totals. Leading all-zero rows are omitted. Purchase costs and resource balances are not included in the upgrade totals.
+Pilot plans list A-Coins, Pilot Marks, and XP. XP is shown separately because the site treats it as an alternative to spending A-Coins. For mods, use `--rarity` to distinguish variants with the same name. `--mech-rarity` adjusts totals and shortfalls for the host mech (defaults to legendary); the breakdown uses the site's legendary base costs. Plans exclude purchase costs.
 
-Schedules come from the [live calculator data](https://mecharena.infohubhq.in/mech_upgrade_costs.json) and use the stored energy, as the calculator does. In particular, Dreadshot 10 retains its original `energy: 8` and uses the energy-8 schedule.
+Use `--export` with a new `.md` or `.html` file. Open the HTML and use your browser's Print or Save as PDF. Existing files are not overwritten.
+
+## Catalogs
+
+| Catalog | Regenerate |
+| --- | --- |
+| [dataset/mechs-and-weapons.json](dataset/mechs-and-weapons.json) (formerly `master_list.json`) | `node .\build-mechs-and-weapons.cjs` |
+| [dataset/pilots.json](dataset/pilots.json) and [dataset/mods.json](dataset/mods.json) | `node .\build-pilot-mod-data.cjs` |
+
+The mech and weapon catalog preserves every field in [dataset/list.json](dataset/list.json). `weapon_type` uses the [community wiki's family classifications](https://mecharena.wiki.gg/wiki/Weapons); `null` means either a mech or an unverified weapon family. `upgrade_to_max` includes the first paid starting rank, the target (6★ L7), base resource totals, and per-step costs and running totals. Leading all-zero rows are omitted. Purchase costs and resource balances are not included in the upgrade totals.
+
+Mech and weapon schedules come from the [live calculator data](https://mecharena.infohubhq.in/mech_upgrade_costs.json) and use the stored energy, as the calculator does. In particular, Dreadshot 10 retains its original `energy: 8` and uses the energy-8 schedule. The pilot and mod importer fetches the site's [pilot list](https://mecharena.infohubhq.in/pilot_list.json), [pilot costs](https://mecharena.infohubhq.in/pilot_upgrade_costs.json), [mod list](https://mecharena.infohubhq.in/mod_list.json), and [mod costs](https://mecharena.infohubhq.in/mod_cost.json).
+
+## Live calculator snapshots
+
+```powershell
+node .\refresh-examples.cjs
+```
+
+This captures fresh local PNGs in `examples\empty`, `examples\calc-volti`, `examples\pilot-upgrade-calculator`, and `examples\mod-calculator`. They show the empty calculator, the existing Volti scenario, an Archangel plan, and an epic Perimeter ML plan. Screenshots are gitignored; the refresh command leaves older saved HTML untouched.
+
+Run the planner tests with `npm.cmd test`.
