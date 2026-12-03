@@ -1,20 +1,4 @@
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator.html
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/acoin.webp
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/blueprints.png
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/clarity.js.download
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/credits.webp
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/f.txt
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/js
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/main.1b0f3f05.js.download
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/main.5864e8ce.css
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/Volti.png
-examples/calc-volti/Mech Arena Upgrade Calculator - Upgrade Calculator_files/w72giw8brp
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator.html
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator_files/clarity.js.download
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator_files/f.txt
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator_files/js
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator_files/main.1b0f3f05.js.download
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator_files/main.5864e8ce.css
-examples/empty/Mech Arena Upgrade Calculator - Upgrade Calculator_files/w72giw8brp
+/examples/*/Mech Arena Upgrade Calculator - Upgrade Calculator.html
+/examples/*/Mech Arena Upgrade Calculator - Upgrade Calculator_files/
 node_modules/
 .github/

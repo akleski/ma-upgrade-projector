@@ -36,10 +36,11 @@ async function run(args) {
     return;
   }
   const [name, rawStars, rawLevel, rawCoins, rawBlueprints, mode] = args;
-  if (!name?.trim() || args.length < 5 || args.length > 6 || (mode && mode !== '--detailed')) {
+  const item = name?.trim();
+  const detailed = mode === '--detailed';
+  if (!item || args.length < 5 || args.length > 6 || (args.length === 6 && !detailed)) {
     throw new Error(usage);
   }
-  const item = name.trim();
   const stars = integer(rawStars, 'Stars', 1, 6);
   const level = integer(rawLevel, 'Level', 1, 7);
   const coins = integer(rawCoins, 'A-Coins', 0);
@@ -92,7 +93,7 @@ async function run(args) {
     const output = summary.slice(first, last).filter(line => line !== 'Get Weekly Earning Details')
       .map(line => ['Total Upgrade Cost', 'Resource Analysis'].includes(line) ? `### ${line}` : line);
 
-    if (mode === '--detailed') {
+    if (detailed) {
       await details.click();
       const table = main.getByRole('table');
       await table.waitFor();

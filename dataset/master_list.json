@@ -109,7 +109,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Arc Torrent 6.png",
-    "weapon_type": null,
+    "weapon_type": "close_quarters",
     "upgrade_to_max": {
       "from": "4★ L1",
       "to": "6★ L7",
@@ -152,7 +152,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Arc Torrent 10.png",
-    "weapon_type": null,
+    "weapon_type": "close_quarters",
     "upgrade_to_max": {
       "from": "4★ L1",
       "to": "6★ L7",
@@ -195,7 +195,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Arc Torrent 12.png",
-    "weapon_type": null,
+    "weapon_type": "close_quarters",
     "upgrade_to_max": {
       "from": "4★ L1",
       "to": "6★ L7",
@@ -480,7 +480,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Berserker 8.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -544,7 +544,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Berserker 8.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -608,7 +608,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Berserker 10.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -672,7 +672,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Berserker 12.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -736,7 +736,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Berserker 16.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1312,7 +1312,7 @@
       "currency": "Paid"
     },
     "image_url": "/mech_weapon_images/Bouncecritter 6.png",
-    "weapon_type": null,
+    "weapon_type": "barrage",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1376,7 +1376,7 @@
       "currency": "Paid"
     },
     "image_url": "/mech_weapon_images/Bouncecritter 8.png",
-    "weapon_type": null,
+    "weapon_type": "barrage",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1440,7 +1440,7 @@
       "currency": "Paid"
     },
     "image_url": "/mech_weapon_images/Bouncecritter 10.png",
-    "weapon_type": null,
+    "weapon_type": "barrage",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1504,7 +1504,7 @@
       "currency": "Paid"
     },
     "image_url": "/mech_weapon_images/Bouncecritter 12.png",
-    "weapon_type": null,
+    "weapon_type": "barrage",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1568,7 +1568,7 @@
       "currency": "Paid"
     },
     "image_url": "/mech_weapon_images/Bouncecritter 16.png",
-    "weapon_type": null,
+    "weapon_type": "barrage",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1632,7 +1632,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Burrow beam 6.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1696,7 +1696,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Burrow beam 8.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1760,7 +1760,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Burrow beam 10.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1824,7 +1824,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Burrow beam 12.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -1888,7 +1888,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Burrow beam 16.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2144,7 +2144,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Charge rocket 6.png",
-    "weapon_type": null,
+    "weapon_type": "missile",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2208,7 +2208,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Charge Rocket 8.png",
-    "weapon_type": null,
+    "weapon_type": "missile",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2272,7 +2272,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Charge rocket 10.png",
-    "weapon_type": null,
+    "weapon_type": "missile",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2336,7 +2336,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Charge rocket 12.png",
-    "weapon_type": null,
+    "weapon_type": "missile",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2400,7 +2400,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Charge rocket 16.png",
-    "weapon_type": null,
+    "weapon_type": "missile",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2827,7 +2827,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Continuum 6.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2891,7 +2891,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Continuum 8.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -2955,7 +2955,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Continuum 10.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3019,7 +3019,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Continuum 12.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3083,7 +3083,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Continuum 16.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3147,7 +3147,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Compound beam 6.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3211,7 +3211,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Compound beam 8.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3275,7 +3275,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Compound beam 10.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3339,7 +3339,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Compound beam 12.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -3403,7 +3403,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Compound beam 16.png",
-    "weapon_type": null,
+    "weapon_type": "beam",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -11770,7 +11770,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Quasher 6.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -11834,7 +11834,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Quasher 8.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -11898,7 +11898,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Quasher 10.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -11962,7 +11962,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Quasher 12.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -12026,7 +12026,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Quasher 12.png",
-    "weapon_type": null,
+    "weapon_type": "sniper",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -12282,7 +12282,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Reaver 6.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -12346,7 +12346,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Reaver 8.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -12410,7 +12410,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Reaver 10.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -12474,7 +12474,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Reaver 12.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -12538,7 +12538,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Reaver 16.png",
-    "weapon_type": null,
+    "weapon_type": "assault",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -14338,7 +14338,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Versa 6.png",
-    "weapon_type": null,
+    "weapon_type": "heavy_duty",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -14402,7 +14402,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Versa 8.png",
-    "weapon_type": null,
+    "weapon_type": "heavy_duty",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -14466,7 +14466,7 @@
       "currency": "Credits"
     },
     "image_url": "/mech_weapon_images/Versa 10.png",
-    "weapon_type": null,
+    "weapon_type": "heavy_duty",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -14530,7 +14530,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Versa 12.png",
-    "weapon_type": null,
+    "weapon_type": "heavy_duty",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",
@@ -14594,7 +14594,7 @@
       "currency": "A-Coins"
     },
     "image_url": "/mech_weapon_images/Versa 16.png",
-    "weapon_type": null,
+    "weapon_type": "heavy_duty",
     "upgrade_to_max": {
       "from": "1★ L1",
       "to": "6★ L7",

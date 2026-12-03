@@ -20,7 +20,7 @@ Chrome is tried first, then Edge. To use a specific Chromium executable, set `CH
 
 ## Master catalog
 
-Regenerate [dataset/master_list.json](dataset/master_list.json) with:
+[dataset/master_list.json](dataset/master_list.json) is the only generated catalog. Regenerate it with:
 
 ```powershell
 node .\build-master-list.cjs
