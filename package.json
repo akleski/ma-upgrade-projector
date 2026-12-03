@@ -1,0 +1,11 @@
+{
+  "name": "ma-upgrade-projector",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "calculate": "node calculate.cjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.2"
+  }
+}
